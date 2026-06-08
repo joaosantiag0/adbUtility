@@ -1,15 +1,46 @@
 {
   "name": "adbutility",
   "version": "1.0.0",
+  "description": "Terminal-based TUI for managing Android devices via ADB — build, install, and manage APKs",
   "main": "src/index.js",
-  "scripts": {
-    "start": "node src/index.js",
-    "test": "jest --verbose"
+  "bin": {
+    "adbutility": "bin/adbutility.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node bin/adbutility.js",
+    "test": "jest --verbose",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "adb",
+    "android",
+    "tui",
+    "cli",
+    "apk",
+    "gradle",
+    "logcat",
+    "blessed",
+    "terminal"
+  ],
+  "author": "João Santiago",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joaosantiag0/adbUtility.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joaosantiag0/adbUtility/issues"
+  },
+  "homepage": "https://github.com/joaosantiag0/adbUtility#readme",
+  "engines": {
+    "node": ">=14"
+  },
   "dependencies": {
     "blessed": "^0.1.81"
   },

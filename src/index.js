@@ -8,7 +8,6 @@ const InstallPage = require('./ui/pages/installPage');
 const ReinstallPage = require('./ui/pages/reinstallPage');
 const BuildPage = require('./ui/pages/buildPage');
 const LogcatPage = require('./ui/pages/logcatPage');
-const LanguagePage = require('./ui/pages/languagePage');
 const { loadDevices, saveDevices, loadSettings } = require('./config/store');
 const { setLocale } = require('./i18n');
 
